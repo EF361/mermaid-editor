@@ -96,4 +96,4 @@ For bugs or security concerns, please [open an issue](https://github.com/EF361/m
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
-**Crafted with precision by Alicia Goh (EF361).**
+**Crafted with precision by Jiro (EF361).**
